@@ -52,8 +52,15 @@
 打开文件夹后，运行main.py文件。
 
 ### 方式二：使用打包好的 .exe 程序（推荐）
+使用以下命令生成DataHelper.exe，生成位置在文件夹dist中，双击图标可直接运行。
+此图标可直接复制到桌面，使用时直接双击图标即可运行。
 
-如果你已经下载了打包好的 `dist/DataHelper.exe`，直接双击图标即可运行，无需安装 Python 环境。此图标可直接复制到桌面，使用时直接双击图标即可运行。
+Bash
+
+```
+pyinstaller --noconsole --onefile --name=DataHelper main.py
+```
+
 
 ### 操作流程
 
