@@ -1,0 +1,9 @@
+{
+    "shrink_input": "",
+    "shrink_output_dir": "",
+    "shrink_percent": 10.0,
+    "shrink_method": "random",
+    "convert_input": "",
+    "convert_output_dir": "",
+    "convert_fmt": "csv"
+}
